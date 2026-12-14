@@ -12,6 +12,7 @@
 | `npm run export:test` | 匯出流程 QA | Electron、`vendor/ffmpeg` |
 | `npm run recovery:test`、`npm run update:test` | 崩潰復原與更新檢查 QA（更新檢查用模擬回應，不連網） | Electron |
 | `npm run export:test:real` | 完整 1080p60 真實匯出 | 同上，耗時較久 |
+| `npm run export:bench` | 匯出效能量測：每格拆成產生畫面、複製、裁切、編碼，並記錄 CPU、GPU 與 FFmpeg 編碼器；結果在 `dev/tests/artifacts/export-bench-*/report.json`。加 `-- --quick` 只跑 1080p | 同上 |
 | `npm run release:build`、`npm run release:check -- --public` | 打包與公開發布閘門 | 完整 GPL 原始碼 ZIP |
 | `npm run release:upload` | 檢查並列出要附在 GitHub Release 的檔案；加 `-- --publish` 才用 `gh` 建立草稿 Release | `gh` 已登入 |
 
